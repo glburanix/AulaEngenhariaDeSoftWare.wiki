@@ -1,1 +1,1 @@
-![a](https://www.google.com.br/search?q=virtualiza%C3%A7%C3%A3o:+docker&sxsrf=ALeKk02Fa04sNkfsACnKaNbAkkWxnZ0QCg:1592076230257&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiBl6ORwv_pAhUGnOAKHWk8ABEQ_AUoAnoECAwQBA&biw=1600&bih=789#imgrc=xCMOkMtiSI1IXM&imgdii=k6MEJPuk3ryznM)
+![1](virtualization-vs-containers-100663417-large.idge_)
